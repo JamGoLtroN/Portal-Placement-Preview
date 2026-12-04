@@ -1,5 +1,7 @@
 # Portal Placement Preview
 
+![Gameplay demonstration of red and green portal placement indicators](portal-demo.gif)
+
 **Stop guessing where to build your next teleport portal!**
 
 A lightweight quality-of-life mod for Kingdom Two Crowns, tested with the Pharaoh Lands DLC.

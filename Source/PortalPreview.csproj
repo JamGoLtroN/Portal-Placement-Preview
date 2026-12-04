@@ -1,0 +1,4 @@
+<Project Sdk="Microsoft.NET.Sdk">
+<PropertyGroup><TargetFramework>net6.0</TargetFramework><AssemblyName>PortalPlacementPreview</AssemblyName><ImplicitUsings>enable</ImplicitUsings><Nullable>disable</Nullable><EnableDefaultCompileItems>true</EnableDefaultCompileItems></PropertyGroup>
+<ItemGroup><Reference Include="$(GamePath)\BepInEx\core\*.dll" Exclude="$(GamePath)\BepInEx\core\dobby.dll"/><Reference Include="$(GamePath)\BepInEx\interop\*.dll"/></ItemGroup>
+</Project>
